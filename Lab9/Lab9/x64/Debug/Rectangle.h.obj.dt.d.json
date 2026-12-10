@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\ооп\\lab9\\lab9\\rectangle.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\ооп\\lab9\\lab9\\geomfigure.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
